@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .navbar{
+            height: 70px;
+            width: 100%;
+            background-color: rgb(99, 164, 205);
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .mainbox{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 12px;
+        }
+        .box1{
+            position: relative;
+        }
+        .a{
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: black;
+            color: white;
+            border: 1px solid black;
+            z-index: 100;
+            min-width: 150px;
+            padding: 10px;
+        }
+        .box1:hover .a{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        @media only screen and (max-width:376px) {
+            .navbar{
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                background-color: black;
+                color: white;
+                height: 250px;
+            }
+            .mainbox{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+            }
+            .mainbox3{
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="mainbox">Codinglab</div>
+        <div class="mainbox">
+            <div class="box box1">Home
+                <div class="a">
+                    <div class="ah">Codinglab</div>
+                    <div class="ah">Home</div>
+                    <div class="ah">About</div>
+                    <div class="ah">Portfolio</div>
+                    <div class="ah">Services</div>
+                    <div class="ah">Contact</div>
+                </div>
+            </div>
+            <div class="box">About</div>
+            <div class="box">Portfolio</div>
+            <div class="box">Services</div>
+            <div class="box">Contact</div>
+        </div>
+        <div class="mainbox mainbox3">
+            <i class="fa-solid fa-moon" style="color: #ffffff;"></i>
+            
+        </div>
+    </div>
+</body>
+</html>

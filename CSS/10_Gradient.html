@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Types of Gradient: 
+     1. Liner
+     2. Radial 
+     3. Conic -->
+    <style>
+        .box{
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+
+            border-radius: 50%;
+
+            background-image: linear-gradient(red,blue,green);
+            background-image: linear-gradient(to bottom right,red,blue,green);
+            background-image: linear-gradient(red,blue,yellow 50%);
+            background-image: linear-gradient(red,blue,rgba(9, 113, 10, 0.614));
+            background-image:repeating-linear-gradient(to top right,red,green,blue 10%);
+
+
+            background-image: radial-gradient(blue,green,yellow);
+            background-image: radial-gradient(blue,green 50%,yellow 30%);
+            background-image: repeating-radial-gradient(red,green,yellow,blue 10%);
+
+
+            background-image: conic-gradient(red,green,blue);
+            background-image: conic-gradient(red,green,blue 50%);
+            background-image: conic-gradient(red 0deg,red 90deg,blue 90deg,blue 180deg, green 180deg,green 270deg,yellow 270deg,yellow 360deg);
+            background-image: repeating-conic-gradient(red,blue,green 5%);
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>

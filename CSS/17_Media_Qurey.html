@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*  .box{
+            height: 600px;
+            width: 600px;
+            border: 2px solid black;
+            background-color: blue;
+        }
+
+        @media only screen and (max-width:375px) {
+            
+              .box{
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            background-color: red;
+        }
+    }*/
+
+        .mainbox {
+            height: 65px;
+            width: 100%;
+            border: 2px solid black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: cadetblue;
+            font-size: 20px;
+
+        }
+
+        .subbox {
+            height: 60px;
+            width: 500px;
+            /*border: 2px solid black;*/
+        }
+
+        .subbox2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .subbox1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        @media only screen and (max-width:375px) {
+            .mainbox {
+                height: 400px;
+                width: 100%;
+                border: 2px solid black;
+                display: flex;
+                flex-direction: column;
+
+                background-color: cadetblue;
+                font-size: 20px;
+
+            }
+
+            .subbox {
+                height: 60px;
+                width: 100%;
+                /* border: 2px solid black; */
+            }
+
+            .subbox2 {
+                height: 300px;
+                display: flex;
+                flex-direction: column;
+
+            }
+
+            .subbox1 {
+                display: flex;
+                flex-direction: column;
+
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="box"></div> -->
+
+    <div class="mainbox">
+        <div class="subbox subbox1">
+            <div class="box">Navbar</div>
+        </div>
+        <div class="subbox subbox2">
+            <div class="box">Home</div>
+            <div class="box">About</div>
+            <div class="box">Services</div>
+            <div class="box">Our Products</div>
+        </div>
+    </div>
+</body>
+
+</html>
